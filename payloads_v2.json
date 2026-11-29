@@ -4643,6 +4643,26 @@
       "icon_key": ""
     },
     {
+      "id": "vi-patch-x",
+      "name": "VI-Patch X",
+      "filename": "vi-patch-x_v1.6.2.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/vi-patch-x_v1.6.2.elf",
+      "source": "",
+      "source_direct": "",
+      "author": "bsk193",
+      "details_url": "",
+      "release_notes": "VI-Patch Payload 1.6.2 (X build). Settings in /data/vi-patch; log in /data/vi-patch/payload.log.",
+      "description": "Our build of VI-Patch for Grand Theft Auto VI (PPSA38500 v01.002.001). Adds 40 FPS, 720p, live third-person FOV, ultrawide, PS5 Pro presets and per-profile settings, with a web page on the PS5 to pick patches. Don't use together with VI-Patch or the VI-Patch XML.",
+      "last_update": "2026-11-29",
+      "version": "1.6.2",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "ef366d20c95e78585db69856de108d985bfda8e366eb35b0e07a2c90be2f021b",
+      "icon_key": ""
+    },
+    {
       "id": "webkit-autoloader-installer",
       "name": "WebKit Autoloader Installer",
       "filename": "webkit-autoloader-installer_v0.0.1.elf",
