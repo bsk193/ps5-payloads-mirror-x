@@ -1,6 +1,9 @@
 name: Check for updates
 
 on:
+  schedule:
+    # 00:00 and 12:00 UTC (Lisbon winter time; 01:00/13:00 in summer)
+    - cron: "0 0,12 * * *"
   workflow_dispatch:
     inputs:
       slot:
@@ -56,7 +59,7 @@ jobs:
             exit 0
           fi
           {
-            echo "Catalog: upstream updates (manual check)"
+            echo "Catalog: upstream updates (${{ github.event_name == 'schedule' && 'scheduled' || 'manual' }} check)"
             echo
             grep -E '^  UPDATE' scan.log | sed 's/^  UPDATE  /- /' || true
           } > msg.txt
