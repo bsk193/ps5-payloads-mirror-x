@@ -285,6 +285,25 @@
     "icon_key": "6b0563518b0f643c3123c8cd93b4fb329217b2433c92f75e58b71cf7e90a52e5"
   },
   {
+    "id": "patchdl",
+    "name": "PatchDL",
+    "filename": "patchdl_0.3.13.elf",
+    "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/patchdl_0.3.13.elf",
+    "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+    "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf",
+    "author": "knutwurst",
+    "details_url": "https://github.com/knutwurst/ps5-patchdl",
+    "release_notes": "Adds an About box on the settings page with copyright, license and build source. Send patchdl_0.3.13.elf with your ELF loader and open the address from the notification.",
+    "description": "Official updates for your PS5 and PS4 games from any browser. Finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI plus a home-screen tile. Firmware 1.00 to 13.60.",
+    "last_update": "2026-11-14",
+    "version": "0.3.13",
+    "category": "Utilities & Tools",
+    "min_fw": "",
+    "max_fw": "",
+    "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
+    "icon_key": ""
+  },
+  {
     "id": "ps4mount",
     "name": "PS4 Mount",
     "filename": "ps4mount.elf",

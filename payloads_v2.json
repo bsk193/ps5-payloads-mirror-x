@@ -1963,6 +1963,26 @@
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
+      "id": "patchdl",
+      "name": "PatchDL",
+      "filename": "patchdl_0.3.13.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/patchdl_0.3.13.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf",
+      "author": "knutwurst",
+      "details_url": "https://github.com/knutwurst/ps5-patchdl",
+      "release_notes": "Adds an About box on the settings page with copyright, license and build source. Send patchdl_0.3.13.elf with your ELF loader and open the address from the notification.",
+      "description": "Official updates for your PS5 and PS4 games from any browser. Finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI plus a home-screen tile. Firmware 1.00 to 13.60.",
+      "last_update": "2026-11-14",
+      "version": "0.3.13",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
+      "icon_key": ""
+    },
+    {
       "id": "pldmgr",
       "name": "Payload Manager",
       "filename": "pldmgr_v0.6.3.elf",
