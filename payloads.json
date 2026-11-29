@@ -38,6 +38,25 @@
     "icon_key": ""
   },
   {
+    "id": "vi-patch-x",
+    "name": "VI-Patch X",
+    "filename": "vi-patch-x_v1.6.elf",
+    "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/vi-patch-x_v1.6.elf",
+    "source": "",
+    "source_direct": "",
+    "author": "bsk193",
+    "details_url": "",
+    "release_notes": "VI-Patch Payload 1.6 (X build). Settings in /data/vi-patch; log in /data/vi-patch/payload.log.",
+    "description": "Our build of VI-Patch for Grand Theft Auto VI (PPSA38500 v01.002.001). Adds 40 FPS, 720p, live third-person FOV, ultrawide, PS5 Pro presets and per-profile settings, with a web page on the PS5 to pick patches. Don't use together with VI-Patch or the VI-Patch XML.",
+    "last_update": "2026-11-29",
+    "version": "1.6",
+    "category": "Utilities & Tools",
+    "min_fw": "",
+    "max_fw": "",
+    "checksum": "74e4761b513f45c43c6ec443822099ea611e5327ed5d6be7eea599be6a16fbcd",
+    "icon_key": ""
+  },
+  {
     "id": "prefbar",
     "name": "PrefBar",
     "filename": "Prefbar_V0.3.1.elf",
