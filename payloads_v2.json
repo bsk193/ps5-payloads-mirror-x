@@ -1943,6 +1943,26 @@
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexHEN-PS5_v1.00.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/nexHEN-PS5_v1.00.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "author": "ItsJokerZz",
+      "details_url": "https://github.com/ItsJokerZz/nexHEN",
+      "release_notes": "First release. Send nexHEN-PS5.elf to an ELF loader on port 9021, then open Settings > nexHEN Toolbox. Put payloads, plugins and packages in /data/nexHEN/payloads, plugins and pkgs.",
+      "description": "Homebrew enabler for PS4 and PS5 with a native toolbox, instant per-game plugins, home-screen folders, game overlay, cheats and a package installer. Takes over from etaHEN, PIZZA-HEN or onionHEN without a reboot and stays compatible with their ports (9028 jailbreak, 9090 installer). Fake PKG support needs kstuff.",
+      "last_update": "2026-12-08",
+      "version": "1.00",
+      "category": "System & Jailbreak",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
+      "icon_key": ""
+    },
+    {
       "id": "npfakesignin",
       "name": "NPFakeSignIn",
       "filename": "np-fake-signin-ps5_0.2_beta.elf",
