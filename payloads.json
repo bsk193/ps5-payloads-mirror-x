@@ -1,5 +1,24 @@
 [
   {
+    "id": "patchdl",
+    "name": "PatchDL",
+    "filename": "patchdl_0.3.17.elf",
+    "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/patchdl_0.3.17.elf",
+    "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+    "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
+    "author": "knutwurst",
+    "details_url": "https://github.com/knutwurst/ps5-patchdl",
+    "release_notes": "**Full Changelog**: https://github.com/knutwurst/ps5-patchdl/compare/v0.3.16...v0.3.17",
+    "description": "Official updates for your PS5 and PS4 games from any browser. Finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI plus a home-screen tile. Firmware 1.00 to 13.60.",
+    "last_update": "2026-12-15",
+    "version": "0.3.17",
+    "category": "Utilities & Tools",
+    "min_fw": "",
+    "max_fw": "",
+    "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
+    "icon_key": ""
+  },
+  {
     "id": "gta6-fps-unlocker",
     "name": "GTA VI FPS Unlocker",
     "filename": "ViceTuner_v2.3.2.elf",
@@ -73,25 +92,6 @@
     "min_fw": "",
     "max_fw": "",
     "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
-    "icon_key": ""
-  },
-  {
-    "id": "patchdl",
-    "name": "PatchDL",
-    "filename": "patchdl_0.3.16.elf",
-    "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/patchdl_0.3.16.elf",
-    "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-    "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
-    "author": "knutwurst",
-    "details_url": "https://github.com/knutwurst/ps5-patchdl",
-    "release_notes": "- When Sony's server answers with a redirect, PatchDL now follows it if it points to another Sony server. Before, a PS4 manifest fetch stopped at any redirect from plain http to https (#33). PatchDL resolves the new host with its own resolver and still checks the certificate against Sony's root.\n- If PatchDL doesn't follow a redirect, the message names the host it was sent to. A host that isn't Sony's usually means a DNS filter or block list on your network.",
-    "description": "Official updates for your PS5 and PS4 games from any browser. Finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI plus a home-screen tile. Firmware 1.00 to 13.60.",
-    "last_update": "2026-12-12",
-    "version": "0.3.16",
-    "category": "Utilities & Tools",
-    "min_fw": "",
-    "max_fw": "",
-    "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40",
     "icon_key": ""
   },
   {
