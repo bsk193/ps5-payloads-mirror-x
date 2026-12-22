@@ -1523,6 +1523,26 @@
       "icon_key": ""
     },
     {
+      "id": "gta6-fps-unlocker",
+      "name": "GTA VI FPS Unlocker",
+      "filename": "ViceTuner_v2.4.1.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ViceTuner_v2.4.1.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
+      "author": "HSgod",
+      "details_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "release_notes": "### What's new in v2.4.1:\n- Full GTA VI 01.003.001 Support (alongside 01.000 - 01.002):\n  - Automatic game version detection across PPSA01547, PPSA29660, and PPSA38500 — just launch the game and ViceTuner picks the right profile automatically.\n  - Full support on 01.003.001 for FPS unlock (accurate 1.0x speed), Internal Render Scale (TAA2U & PSSR), built-in 120 Hz output, VRR LFC, Pause/Map 120 FPS, Frame Generation, Pro/Base High-Res memory expansion, Performance tweaks (Shadows, Reflections, Volumetrics, LOD, BVH, Motion Blur), ReShade Visuals & sliders, Camera FOV & Ultrawide Aspect, and all Anti-Downgrade switches (Sky Fix, LOD Lock, Action-Mode Quality Lock).\n  - Fixed the 01.003.001 startup crash (CE-108255-1) caused by read-only scratch memory.\n- New MOTION 2x Frame Generation Mode:\n  - Added MOTION 2x (fg_mode=3), an adaptive 2x FrameGen mode with multi-sample depth checks for cleaner character edges and less ghosting around moving objects.\n  - Added an optional Enhanced HUD toggle (fg_enhanced_hud) for extra protection on translucent HUD overlays and minimap in MOTION 2x, plus local Focus tint protection.\n- SDR & Display Format Fixes (#104, #105):\n  - Frame Generation now detects the exact SDR or HDR format registered by the game instead of guessing, fixing SDR color issues and safely blocking unsupported buffer formats.\n  - Hides the FrameGen multiplier badge whenever generated buffers are not active.\n- Simplified Dynamic Weather — All 181 Cycles (#106, #108, #112):\n  - Replaced the old seasonal weather modes with a single ON/OFF Dynamic Weather toggle that unlocks all 181 weather cycles.\n  - Uses zero code cave, so it works cleanly alongside Leonida Enhanced Edition and other mods on both 01.000 - 01.002 and 01.003.001.\n- Removed Close Game Fix:\n  - Removed the obsolete close_fix option since update 01.003 fixed the close-game crash natively (older config files still load safely).\n- Web UI & Stability Fixes:\n  - Fixed Visuals post-FX toggles (Disable Vignette, Film Grain, Chromatic Aberration, Lens Distortion) and Anti-Downgrade switches resetting after launching the game.\n  - Fixed 01.003.001 patch matching for Low Reflections, LOD Scale, Low BVH, RT Shadows, and Output Resolution.",
+      "description": "Unlocks the frame rate in Grand Theft Auto VI on a jailbroken PS5.",
+      "last_update": "2026-12-22",
+      "version": "2.4.1",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
+      "icon_key": ""
+    },
+    {
       "id": "jobeeslair",
       "name": "Jobee's Lair",
       "filename": "JobeesLair.exfat",
@@ -5800,6 +5820,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "ps5upload",
+      "name": "PS5Upload",
+      "filename": "ps5upload-13.1.53.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ps5upload-13.1.53.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/ps5upload-13.1.53.elf",
+      "author": "phantomptr",
+      "details_url": "https://github.com/phantomptr/ps5upload/releases",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-22",
+      "version": "13.1.53",
+      "category": "Networking & Servers",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "3a8f2df82aaac969b897247846355c56414fd952f1295b057d70edff28409972",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
