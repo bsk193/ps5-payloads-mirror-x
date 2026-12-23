@@ -5923,6 +5923,26 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
+      "id": "ps5upload",
+      "name": "PS5Upload",
+      "filename": "ps5upload-13.1.56.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ps5upload-13.1.56.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+      "author": "phantomptr",
+      "details_url": "https://github.com/phantomptr/ps5upload/releases",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-23",
+      "version": "13.1.56",
+      "category": "Networking & Servers",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "shadowmountplus",
       "name": "ShadowMountPlus",
       "filename": "shadowmount_1.4_test.elf",
