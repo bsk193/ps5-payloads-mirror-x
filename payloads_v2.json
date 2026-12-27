@@ -603,6 +603,26 @@
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
+      "id": "cheatrunner",
+      "name": "CheatRunner",
+      "filename": "CheatRunner_v0.18.2.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/CheatRunner_v0.18.2.elf",
+      "source": "https://github.com/notmaj0r/CheatRunner/releases",
+      "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
+      "author": "notmaj0r",
+      "details_url": "https://github.com/notmaj0r/CheatRunner/releases",
+      "release_notes": "# CheatRunner v0.18.2",
+      "description": "Web-based game cheat trainer",
+      "last_update": "2026-12-27",
+      "version": "0.18.2",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
+      "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
+    },
+    {
       "id": "elfarsenal",
       "name": "ELFArsenal",
       "filename": "elf-arsenal_v1.6.22.elf",
@@ -1600,6 +1620,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
+      "icon_key": ""
+    },
+    {
+      "id": "gta6-fps-unlocker",
+      "name": "GTA VI FPS Unlocker",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ViceTuner_v2.4.4.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "author": "HSgod",
+      "details_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "release_notes": "What's new in v2.4.4:\n- Universal XOM Data-Only Mode for all retail GTA VI builds (#139, #142):\n  - Retail PSN & disc copies on previously unmapped builds (including 01.002.002, 01.003.000, and future updates) now work automatically without needing hardcoded build offsets.\n  - Safely discovers live FPS telemetry (fwTimer) and CSettingsManager in RAM, auto-applying FPS Cap (30 / 40 / 60 FPS), Motion Blur, and LOD Scale once loaded in-game (~40s) with cutscene/reload keepalive.\n  - Live in-game graphics tweaks (Low Shadows T1-T3, Low Reflections, Low Volumetrics, Low RT BVH, PS5 Pro Half-Res RT) and PS5 Pro PSSR Render Scale (50% / 59% / 67%) apply immediately when toggled in the Web UI.\n- Fixed live XOM settings & FW 14.40 / 14.42 compatibility:\n  - Fixed live CSettingsManager tweaks (FPS, graphics, and PS5 Pro PSSR) silently reverting to stock when ApplySettings ran — ViceTuner now updates m_PendingSettings (+0x6a0) so live changes stick on both mapped and unmapped retail builds.\n  - Fixed RAM write failures on FW 14.40 / 14.42 when mdbg_copyin is blocked on RW pages using a safe RW-only page-table fallback, and fixed the FW 14.40 boot/scan kernel panic.\n  - Hidden Full-Mode-only presets on the Quick tab in XOM Data-Only Mode so only supported live controls are shown (#135).\n- Persistent Camera FOV & Ultrawide Aspect Ratio (Full Mode):\n  - Camera FOV Scale and Aspect Ratio (21:9 / 32:9) are now saved in config.txt and automatically restored after restarting the game or console.",
+      "description": "Unlocks the frame rate in Grand Theft Auto VI on a jailbroken PS5.",
+      "last_update": "2026-12-26",
+      "version": "2.4.4",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
       "icon_key": ""
     },
     {
@@ -3400,6 +3440,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "icon_key": ""
+    },
+    {
+      "id": "prosperomgr",
+      "name": "Prospero Manager",
+      "filename": "ProsperoMgr_v1.2.2.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ProsperoMgr_v1.2.2.elf",
+      "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
+      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
+      "author": "notmaj0r",
+      "details_url": "https://github.com/notmaj0r/ProsperoMgr",
+      "release_notes": "# Prospero Manager v1.2.2",
+      "description": "All-in-one PS5 homebrew manager (file browser, payload launcher, companion utilities).",
+      "last_update": "2026-12-27",
+      "version": "1.2.2",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "icon_key": ""
     },
     {
@@ -7900,6 +7960,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "8f195d570e82db37d896b46dadd3a642fb2f7485688122ee836a580cdb1f9ccb",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd",
+      "name": "zftpd",
+      "filename": "zftpd-ps4-v1.9.0-beta.2.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/zftpd-ps4-v1.9.0-beta.2.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps4-v1.9.0-beta.2.elf",
+      "author": "seregonwar",
+      "details_url": "https://github.com/seregonwar/zftpd/releases",
+      "release_notes": "**This is a test version for PS3.** If you want the stable one, use [v1.8.1](https://github.com/seregonwar/zftpd/releases/tag/v1.8.1). On PS4, PS5, macOS and Linux nothing changes.",
+      "description": "Zero-copy FTP/HTTP Server",
+      "last_update": "2026-12-27",
+      "version": "1.9.0-beta.2",
+      "category": "Networking & Servers",
+      "channel": "experimental",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "231e48651a011476c8133953abc92e76622d52a63c1de6282782443b8cecc956",
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     }
   ]
