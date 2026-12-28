@@ -5383,6 +5383,26 @@
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
+      "id": "ps5-linux-loader",
+      "name": "PS5 Linux Loader",
+      "filename": "ps5-linux-loader.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ps5-linux-loader.elf",
+      "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
+      "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
+      "author": "ps5-linux",
+      "details_url": "https://github.com/ps5-linux/ps5-linux-loader/releases",
+      "release_notes": "## What's Changed\n* 13.60 support by @rmuxwashere in https://github.com/ps5-linux/ps5-linux-loader/pull/46\n* 13.20 and 13.00 support by @rmuxwashere in https://github.com/ps5-linux/ps5-linux-loader/pull/49\n* Added support for PS5 Pro on 13.60 by @DeathlySin in https://github.com/ps5-linux/ps5-linux-loader/pull/47\n* loader: remove redundant print by @rmuxnet in https://github.com/ps5-linux/ps5-linux-loader/pull/51\n* Small fix for pro to boot on 13.20 by @Borchev in https://github.com/ps5-linux/ps5-linux-loader/pull/52\n* fix 13.00 WLAN firmware offset by @rmuxnet in https://github.com/ps5-linux/ps5-linux-loader/pull/54\n* Add firmware 11.60 support (regular PS5) by @gzimbric in https://github.com/ps5-linux/ps5-linux-loader/pull/57\n* Add firmware 13.40 and 13.42 support by @soniciso1 in https://github.com/ps5-linux/ps5-linux-loader/pull/58\n* Fix Pro I/O error and add JB Guide by @rmuxwashere in https://github.com/ps5-linux/ps5-linux-loader/pull/61\n* Add support for all 11.xx firmware by @soniciso1 in https://github.com/ps5-linux/ps5-linux-loader/pull/59\n* Fix the build after the 11.xx merge by @gzimbric in https://github.com/ps5-linux/ps5-linux-loader/pull/65\n* ps5: add 12.xx support by @rmuxnet in https://github.com/ps5-linux/ps5-linux-loader/pull/69\n* readme: update discord link by @VanilliteFroyo in https://github.com/ps5-linux/ps5-linux-loader/pull/67\n* Add CONTRIBUTING.md by @rmuxnet in https://github.com/ps5-linux/ps5-linux-loader/pull/73\n* Add PS5 Pro support for 11.xx by @gzimbric in https://github.com/ps5-linux/ps5-linux-loader/pull/76\n* Dump gpu ucode on PS5 Pro. Only 13.20 for now by @Borchev in https://github.com/ps5-linux/ps5-linux-loader/pull/84\n* Added 10.XX support by @soniciso1 in https://github.com/ps5-linux/ps5-linux-loader/pull/72\n* Add PS5 Pro 13.60 GPU ucode offset by @Borchev in https://github.com/ps5-linux/ps5-linux-loader/pull/86\n* update firmware support list in README.md by @m2k7m in https://github.com/ps5-linux/ps5-linux-loader/pull/71\n* docs(readme): fix incorrect Settings paths in README by @knukima in https://github.com/ps5-linux/ps5-linux-loader/pull/89\n* Add PS5 Pro 11.60 Viola firmware support by @mfoster978 in https://github.com/ps5-linux/ps5-linux-loader/pull/91\n* Add PS5 Pro Viola GPU uCode support list by @Borchev in https://github.com/ps5-linux/ps5-linux-loader/pull/90\n* export active bluetooth pairings before booting linux by @Slip-Up in https://github.com/ps5-linux/ps5-linux-loader/pull/97\n* Fix 10.xx by @rdmrocha in https://github.com/ps5-linux/ps5-linux-loader/pull/99\n* Add PS5 Pro 13.00 support by @shehbajdhillon in https://github.com/ps5-linux/ps5-linux-loader/pull/104\n* Backport PS5 Pro GPU firmware offsets, Bluetooth export and zero-size file fixes from soniciso1's fork by @MastaG in https://github.com/ps5-linux/ps5-linux-loader/pull/107",
+      "description": "Linux payload implementing HV exploits to run a custom bootloader",
+      "last_update": "2026-12-28",
+      "version": "2.6",
+      "category": "Loaders",
+      "channel": "stable",
+      "min_fw": "3.00",
+      "max_fw": "7.61",
+      "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
+      "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
+    },
+    {
       "id": "ps5-linux-loader-pro",
       "name": "PS5 Linux Loader (Pro + 13.60 fork)",
       "filename": "ps5-linux-loader-all10-13-20261103-pro.elf",
@@ -6500,6 +6520,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "ps5upload",
+      "name": "PS5Upload",
+      "filename": "ps5upload-14.0.14.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ps5upload-14.0.14.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
+      "author": "phantomptr",
+      "details_url": "https://github.com/phantomptr/ps5upload/releases",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-28",
+      "version": "14.0.14",
+      "category": "Networking & Servers",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
