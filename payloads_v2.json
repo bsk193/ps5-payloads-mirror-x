@@ -2323,6 +2323,26 @@
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
+      "id": "neoenabler",
+      "name": "NeoEnabler",
+      "filename": "neo-manager_v0.9.0-experimental.2.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/neo-manager_v0.9.0-experimental.2.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental.2/neo-manager.elf",
+      "author": "gasb07",
+      "details_url": "https://github.com/gasb07/NeoEnabler/releases",
+      "release_notes": "This is a test version. For everyday use, stay on 0.8.1. It includes everything from 0.8.1 and from 0.9.0-experimental,\nwhich is mostly the work of [drakmor](https://github.com/drakmor), from\n[pull request #62](https://github.com/gasb07/NeoEnabler/pull/62).",
+      "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-28",
+      "version": "0.9.0-experimental.2",
+      "category": "Utilities & Tools",
+      "channel": "experimental",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "d8fbbd997fe5b9cf63a6883d4123bbe8d6a330df6d8b8d5af0ed3d30f27fc156",
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+    },
+    {
       "id": "nexhen",
       "name": "nexHEN",
       "filename": "nexHEN-PS5_v1.00.elf",
@@ -2963,6 +2983,26 @@
       "icon_key": ""
     },
     {
+      "id": "patchdl",
+      "name": "PatchDL",
+      "filename": "patchdl_0.3.20.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/patchdl_0.3.20.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+      "author": "knutwurst",
+      "details_url": "https://github.com/knutwurst/ps5-patchdl",
+      "release_notes": "- GTA 6 updates download now. The update is 208 GiB and PatchDL stopped at 200 GiB with \"bad_manifest\". The limit is now 512 GiB. Thanks to @Shane589 for the fix (#47, #46, #48).\n- PS4 games show their installed version on firmware below 11 again. The console's app database has a different layout there. Thanks to @NicolasR for finding and fixing it (#50, #39).\n- PatchDL checks PS4 updates against the PS4 system software your PS5 firmware can run, also thanks to @NicolasR (#51). 0.3.18 compared the wrong numbers and could offer PS4 updates that don't start on your firmware. The table behind this comes from Sony's release dates. If PatchDL holds back a PS4 update that runs for you, please open an issue with your firmware and the title ID.\n- \"Other versions\" now tells you when Prospero Patches or Orbis Patches doesn't list a game yet (#46).",
+      "description": "Official updates for your PS5 and PS4 games from any browser. Finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI plus a home-screen tile. Firmware 1.00 to 13.60.",
+      "last_update": "2026-12-28",
+      "version": "0.3.20",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
+      "icon_key": ""
+    },
+    {
       "id": "pldmgr",
       "name": "Payload Manager",
       "filename": "pldmgr_v0.6.3.elf",
@@ -3580,6 +3620,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "5d1e401f0f5f16a6959396b14f1155701a572f3d653f060a4e47fb0a1c895abf",
+      "icon_key": ""
+    },
+    {
+      "id": "prosperotv",
+      "name": "ProsperoTV",
+      "filename": "PPSA99003_v01.000.140.zip",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/PPSA99003_v01.000.140.zip",
+      "source": "https://github.com/ThatGuyKalvin/ProsperoTV/releases",
+      "source_direct": "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.140/PPSA99003.zip",
+      "author": "ThatGuyKalvin",
+      "details_url": "https://github.com/ThatGuyKalvin/ProsperoTV",
+      "release_notes": "## New since 01.000.130",
+      "description": "Native IPTV client for PlayStation 5 homebrew with an offline-first iptv-org catalog and hardware-accelerated H.264, HEVC, and VP9 playback.",
+      "last_update": "2026-12-28",
+      "version": "01.000.140",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "7207b4d86cbdd82ed06981116698bd3743563dd574c8c7a67de78e95a5503d60",
       "icon_key": ""
     },
     {
@@ -8140,6 +8200,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "0dbcd12d87511028219f53c9d0db25fbfca3a0a3aa0cd76e1a51eace1bc1d04e",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd",
+      "name": "zftpd",
+      "filename": "zftpd-ps4-v1.9.0-beta.5.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/zftpd-ps4-v1.9.0-beta.5.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps4-v1.9.0-beta.5.elf",
+      "author": "seregonwar",
+      "details_url": "https://github.com/seregonwar/zftpd/releases",
+      "release_notes": "**This is a test version.** If you want the stable one, use [v1.8.1](https://github.com/seregonwar/zftpd/releases/tag/v1.8.1).",
+      "description": "Zero-copy FTP/HTTP Server",
+      "last_update": "2026-12-28",
+      "version": "1.9.0-beta.5",
+      "category": "Networking & Servers",
+      "channel": "experimental",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "b9467189e14ba13ff15ee825e306f611f8bcfd13740752390f810d3a7fcc4283",
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     }
   ]
