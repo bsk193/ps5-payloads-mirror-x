@@ -2843,6 +2843,26 @@
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "filename": "OnionHEN_v1.1.0.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/OnionHEN_v1.1.0.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
+      "author": "aydencharles",
+      "details_url": "https://github.com/aydencharles/onionHEN/releases",
+      "release_notes": "# OnionHEN v1.1.0",
+      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+      "last_update": "2026-12-29",
+      "version": "1.1.0",
+      "category": "System & Jailbreak",
+      "channel": "stable",
+      "min_fw": "4.03",
+      "max_fw": "12.70",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
       "id": "patchdl",
       "name": "PatchDL",
       "filename": "patchdl_0.3.13.elf",
@@ -5060,6 +5080,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
+      "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
+    },
+    {
+      "id": "ps5-date-time-sync",
+      "name": "PS5 Date/Time Sync",
+      "filename": "ps5-date-time-sync.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ps5-date-time-sync.elf",
+      "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
+      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
+      "author": "kerrdec97",
+      "details_url": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
+      "release_notes": "# PS5 Time & Date Sync by Deckerr97",
+      "description": "Automatically restores the system date and time using public NTP servers",
+      "last_update": "2026-12-29",
+      "version": "1.1.0",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
@@ -8300,6 +8340,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "b9467189e14ba13ff15ee825e306f611f8bcfd13740752390f810d3a7fcc4283",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd",
+      "name": "zftpd",
+      "filename": "zftpd-ps4-v1.9.0-beta.6.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/zftpd-ps4-v1.9.0-beta.6.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps4-v1.9.0-beta.6.elf",
+      "author": "seregonwar",
+      "details_url": "https://github.com/seregonwar/zftpd/releases",
+      "release_notes": "**This is a test version.** If you want the stable one, use [v1.8.1](https://github.com/seregonwar/zftpd/releases/tag/v1.8.1).",
+      "description": "Zero-copy FTP/HTTP Server",
+      "last_update": "2026-12-29",
+      "version": "1.9.0-beta.6",
+      "category": "Networking & Servers",
+      "channel": "experimental",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "95abbb5d1b9bc78ad7a661108ceae686b249e4c8f5c9b1dcf6e1dcad407adedf",
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     }
   ]
