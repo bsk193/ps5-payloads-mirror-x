@@ -5763,6 +5763,26 @@
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
+      "id": "ps5-web-file-manager",
+      "name": "PS5 Web File Manager",
+      "filename": "web-file-mgr-v1.19.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/web-file-mgr-v1.19.elf",
+      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
+      "author": "owendswang",
+      "details_url": "https://github.com/owendswang/ps5-web-file-manager/releases",
+      "release_notes": "**Change logs:**\n- Add DualSense controller shortcuts with on-screen button hints (Issue #56):\n   - △ – Refresh files and storage information.\n   - □ – Toggle selection. Hold while moving or scrolling to select multiple items.\n   - L1 / R1 – Switch between storage paths.\n   - L2 / R2 – Copy or move selected items, or the item under the pointer. Then press L2 to paste or R2 to cancel.\n- Redesign **Manage Paths** with individual input fields, inline editing, duplication and manual reordering. Existing configurations are imported automatically (Issue #60).\n- Significantly improve loading, scrolling, sorting and selection performance in large directories.\n- Support Shift-click range selection and Backspace navigation on desktop browsers. (Issue #48)\n- Display local storage capacity at startup without connecting to remote servers.\n- Improve transfer progress reporting, including live file counts during preparation. Fix missing resume prompts after page reloads.\n- Improve remote password handling and standardize SMB, FTP and WebDAV connection, directory listing and capacity query timeouts to 15 seconds.\n- Improve error messages with clearer explanations and affected file paths.\n- Improve browser URL readability, dialog consistency and narrow-screen layouts.\n- Fix unnecessary port switching and prevent the Square button from resizing the browser window on PS5 firmware 4.03.\n- Update NTFS-3G, libarchive and PS5 Web Browser Fullscreen.",
+      "description": "A file manager for PS5 with a web UI",
+      "last_update": "2026-12-30",
+      "version": "1.19",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
+      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
+    },
+    {
       "id": "ps5gamecompressor",
       "name": "PS5GameCompressor",
       "filename": "game-compressor_v1.0.3.elf",
@@ -6780,6 +6800,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "ps5upload",
+      "name": "PS5Upload",
+      "filename": "ps5upload-14.0.20.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ps5upload-14.0.20.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
+      "author": "phantomptr",
+      "details_url": "https://github.com/phantomptr/ps5upload/releases",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-30",
+      "version": "14.0.20",
+      "category": "Networking & Servers",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -8440,6 +8480,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "95abbb5d1b9bc78ad7a661108ceae686b249e4c8f5c9b1dcf6e1dcad407adedf",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd",
+      "name": "zftpd",
+      "filename": "zftpd-ps4-v1.9.0.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/zftpd-ps4-v1.9.0.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0/zftpd-ps4-v1.9.0.elf",
+      "author": "seregonwar",
+      "details_url": "https://github.com/seregonwar/zftpd/releases",
+      "release_notes": "**zftpd 1.9.0 brings a full screen and background FTP to PS3, and adds Brazilian Portuguese and Italian.** If you installed 1.9.0-beta.6, this is the same code.",
+      "description": "Zero-copy FTP/HTTP Server",
+      "last_update": "2026-12-30",
+      "version": "1.9.0",
+      "category": "Networking & Servers",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "4f636699ab600bcec1a66254d36520eb9833aaec17df16922af756f81d8ab94d",
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     }
   ]
