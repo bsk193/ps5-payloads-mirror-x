@@ -3063,6 +3063,26 @@
       "icon_key": ""
     },
     {
+      "id": "patchdl",
+      "name": "PatchDL",
+      "filename": "patchdl_0.3.21.elf",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/patchdl_0.3.21.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
+      "author": "knutwurst",
+      "details_url": "https://github.com/knutwurst/ps5-patchdl",
+      "release_notes": "- I reworded the donation note in all ten languages. Nothing else changed since 0.3.20.",
+      "description": "Official updates for your PS5 and PS4 games from any browser. Finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI plus a home-screen tile. Firmware 1.00 to 13.60.",
+      "last_update": "2026-12-31",
+      "version": "0.3.21",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97",
+      "icon_key": ""
+    },
+    {
       "id": "pldmgr",
       "name": "Payload Manager",
       "filename": "pldmgr_v0.6.3.elf",
@@ -3480,6 +3500,26 @@
       "min_fw": "",
       "max_fw": "",
       "checksum": "77831fe130d0ef2bcf9f89354d483863e442f8d4e25d7be559022075ea83202c",
+      "icon_key": ""
+    },
+    {
+      "id": "pegasusdl",
+      "name": "PegasusDL",
+      "filename": "PPSA99998_vnative-v2.0.12.ffpfsc",
+      "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/PPSA99998_vnative-v2.0.12.ffpfsc",
+      "source": "https://github.com/pegasus-ps5/pegasus-dl/releases",
+      "source_direct": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12/PPSA99998.ffpfsc",
+      "author": "pegasus-ps5",
+      "details_url": "https://github.com/pegasus-ps5/pegasus-dl/releases",
+      "release_notes": "**Store**\n- New Home page with new releases, top rated games, genres, popular games and hidden gems. All games keeps the full list, and you choose which one opens first.\n- Sort by release date, date added, rating or name, and filter by genre and release date.\n- Game pages show the rating, minimum age, number of players, and PS5 Pro and PS VR2 support.\n- Not sure which version to download? Press Options in the version list for a short guide.",
+      "description": "",
+      "last_update": "2026-12-31",
+      "version": "native-v2.0.12",
+      "category": "Utilities & Tools",
+      "channel": "stable",
+      "min_fw": "",
+      "max_fw": "",
+      "checksum": "43b5a33425d124d31fcb75c61c071378ecd5291e2ecb9dcd6ddc9402ed309c61",
       "icon_key": ""
     },
     {
