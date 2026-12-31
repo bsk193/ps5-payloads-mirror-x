@@ -1,5 +1,24 @@
 [
   {
+    "id": "ps5upload",
+    "name": "PS5Upload",
+    "filename": "ps5upload-14.0.21.elf",
+    "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ps5upload-14.0.21.elf",
+    "source": "https://github.com/phantomptr/ps5upload/releases",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+    "author": "phantomptr",
+    "details_url": "https://github.com/phantomptr/ps5upload/releases",
+    "release_notes": "<!-- downloads -->\n### Which file do I download?",
+    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+    "last_update": "2026-12-31",
+    "version": "14.0.21",
+    "category": "Networking & Servers",
+    "min_fw": "",
+    "max_fw": "",
+    "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
+    "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+  },
+  {
     "id": "ps5-web-file-manager",
     "name": "PS5 Web File Manager",
     "filename": "web-file-mgr-v1.19.elf",
@@ -19,25 +38,6 @@
     "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
   },
   {
-    "id": "ps5upload",
-    "name": "PS5Upload",
-    "filename": "ps5upload-14.0.20.elf",
-    "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/ps5upload-14.0.20.elf",
-    "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
-    "author": "phantomptr",
-    "details_url": "https://github.com/phantomptr/ps5upload/releases",
-    "release_notes": "<!-- downloads -->\n### Which file do I download?",
-    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-30",
-    "version": "14.0.20",
-    "category": "Networking & Servers",
-    "min_fw": "",
-    "max_fw": "",
-    "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
-    "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-  },
-  {
     "id": "zftpd",
     "name": "zftpd",
     "filename": "zftpd-ps4-v1.9.0.elf",
@@ -55,6 +55,25 @@
     "max_fw": "",
     "checksum": "4f636699ab600bcec1a66254d36520eb9833aaec17df16922af756f81d8ab94d",
     "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+  },
+  {
+    "id": "neoenabler",
+    "name": "NeoEnabler",
+    "filename": "neo-manager_v0.9.1.elf",
+    "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/neo-manager_v0.9.1.elf",
+    "source": "https://github.com/gasb07/NeoEnabler/releases",
+    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
+    "author": "gasb07",
+    "details_url": "https://github.com/gasb07/NeoEnabler/releases",
+    "release_notes": "Restart the console before you switch to this version, and do not load an older NeoEnabler first.",
+    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+    "last_update": "2026-12-30",
+    "version": "0.9.1",
+    "category": "Utilities & Tools",
+    "min_fw": "",
+    "max_fw": "",
+    "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+    "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
   },
   {
     "id": "webkit-autoloader-installer",
@@ -112,25 +131,6 @@
     "max_fw": "",
     "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
     "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
-  },
-  {
-    "id": "neoenabler",
-    "name": "NeoEnabler",
-    "filename": "neo-manager_v0.9.0.elf",
-    "url": "https://github.com/bsk193/ps5-payloads-mirror-x/releases/download/payloads-mirror/neo-manager_v0.9.0.elf",
-    "source": "https://github.com/gasb07/NeoEnabler/releases",
-    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
-    "author": "gasb07",
-    "details_url": "https://github.com/gasb07/NeoEnabler/releases",
-    "release_notes": "Restart the console before you switch to this version, and do not load an older NeoEnabler first.",
-    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-    "last_update": "2026-12-29",
-    "version": "0.9.0",
-    "category": "Utilities & Tools",
-    "min_fw": "",
-    "max_fw": "",
-    "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
-    "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
   },
   {
     "id": "ps4mount",
